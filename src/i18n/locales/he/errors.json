@@ -1,0 +1,50 @@
+{
+  "NETWORK_ERROR": "שגיאת תקשורת — בדוק את החיבור לאינטרנט ונסה שנית",
+  "INTERNAL_SERVER_ERROR": "אירעה שגיאה פנימית. צוות התמיכה קיבל התראה.",
+
+  "AUTH_INVALID_TOKEN": "פרטי הכניסה אינם תקפים. אנא התחבר מחדש.",
+  "AUTH_TOKEN_EXPIRED": "פג תוקף ההתחברות. אנא התחבר שוב.",
+  "AUTH_SESSION_EXPIRED": "פג תוקף ההתחברות. אנא התחבר שוב.",
+  "AUTH_INSUFFICIENT_ROLE": "אין לך הרשאה לבצע פעולה זו.",
+  "AUTH_USER_NOT_FOUND": "המשתמש לא נמצא. אנא פנה לתמיכה.",
+  "AUTH_COGNITO_UNAVAILABLE": "שירות האימות אינו זמין כרגע. נסה שנית בעוד מספר דקות.",
+
+  "NOT_FOUND_PRODUCT": "המוצר לא נמצא.",
+  "NOT_FOUND_ORDER": "ההזמנה לא נמצאה.",
+  "NOT_FOUND_DIAGNOSIS": "האבחון לא נמצא.",
+  "NOT_FOUND_MEDIA": "הקובץ לא נמצא.",
+  "NOT_FOUND_GENERIC": "הפריט המבוקש לא נמצא.",
+
+  "VALIDATION_REQUEST_BODY": "הנתונים שנשלחו אינם תקינים. אנא בדוק את הטופס ונסה שנית.",
+  "VALIDATION_FILE_TYPE": "סוג הקובץ אינו נתמך.",
+  "VALIDATION_FILE_SIZE": "הקובץ גדול מהמותר.",
+
+  "BUSINESS_COUPON_INVALID": "קוד הקופון אינו תקף.",
+  "BUSINESS_COUPON_ALREADY_USED": "קוד הקופון כבר שומש בעבר.",
+  "BUSINESS_ORDER_ALREADY_PAID": "ההזמנה כבר שולמה.",
+  "BUSINESS_DIAGNOSIS_IN_PROGRESS": "אבחון זה כבר בתהליך עיבוד.",
+  "BUSINESS_PRODUCT_INACTIVE": "המוצר אינו זמין כרגע לרכישה.",
+
+  "PAYMENT_DECLINED": "התשלום נדחה. אנא בדוק את פרטי כרטיס האשראי ונסה שנית.",
+  "PAYMENT_WEBHOOK_INVALID_SIG": "אירעה שגיאה באימות התשלום. פנה לתמיכה.",
+  "PAYMENT_PROVIDER_UNAVAILABLE": "שירות התשלומים אינו זמין כרגע. נסה שנית בעוד מספר דקות.",
+  "PAYMENT_DUPLICATE_WEBHOOK": "הפעולה כבר בוצעה.",
+
+  "LLM_VALIDATION_FAILED": "עיבוד האבחון נכשל מספר פעמים. הצוות קיבל התראה.",
+  "LLM_RATE_LIMITED": "שירות הניתוח עמוס כרגע. ניסיון חוזר יתבצע אוטומטית.",
+  "LLM_PROVIDER_UNAVAILABLE": "שירות הניתוח אינו זמין כרגע. ניסיון חוזר יתבצע אוטומטית.",
+  "LLM_PERMANENT_ERROR": "אירעה שגיאה בעיבוד האבחון. פנה לתמיכה.",
+
+  "INTEGRATION_BOOKPOD_ERROR": "שירות הפקת הספר אינו זמין כרגע. ניסיון חוזר יתבצע אוטומטית.",
+  "INTEGRATION_S3_ERROR": "שגיאה בשירות האחסון. נסה שנית.",
+  "INTEGRATION_EMAIL_ERROR": "שגיאה בשליחת הדוא\"ל. נסה שנית.",
+  "INTEGRATION_QUEUE_ERROR": "שגיאה בתור העיבוד. פנה לתמיכה.",
+
+  "LANDING_PAGE_NOT_FOUND": "דף הנחיתה לא נמצא.",
+  "LANDING_PAGE_INACTIVE": "דף הנחיתה אינו פעיל כרגע.",
+  "GUEST_TOKEN_INVALID": "אסימון הגישה אינו תקף. נסה לרכוש שוב.",
+  "GUEST_TOKEN_EXPIRED": "אסימון הגישה פג תוקף. נסה לרכוש שוב.",
+  "GUEST_SCOPE_VIOLATION": "אין הרשאה לבצע פעולה זו.",
+  "CAPTCHA_REQUIRED": "נדרש אימות CAPTCHA.",
+  "CAPTCHA_INVALID": "אימות ה-CAPTCHA נכשל. נסה שנית."
+}

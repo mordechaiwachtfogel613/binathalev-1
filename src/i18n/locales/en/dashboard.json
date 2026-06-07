@@ -1,0 +1,42 @@
+{
+  "title": "Dashboard",
+  "tabs": {
+    "diagnoses": "Diagnoses",
+    "videos": "Videos"
+  },
+  "mockMode": {
+    "title": "Quick Test Mode",
+    "desc": "Bypasses video upload - for development and testing only",
+    "createMock": "🚀 Create Diagnosis (mock)"
+  },
+  "search": "Search diagnoses",
+  "noDiagnoses": "No diagnoses yet",
+  "startFirst": "Start your first diagnosis",
+  "pendingReports": "Pending Reports ({{count}})",
+  "completedReports": "Completed ({{count}})",
+  "requestDate": "Request date",
+  "startDiagnosis": "Start Diagnosis",
+  "viewStatus": "View Status",
+  "viewReport": "View Report",
+  "share": "Share",
+  "delete": "Delete",
+  "statusBadge": {
+    "failed": "Failed",
+    "processing": "Processing...",
+    "queued": "Queued...",
+    "created": "Waiting...",
+    "awaitingUpload": "Waiting...",
+    "completed": "Completed"
+  },
+  "completedDate": "Completed",
+  "videos": {
+    "noVideos": "No saved videos yet",
+    "noVideosDesc": "Videos are automatically saved as part of the diagnosis process",
+    "buyNew": "Purchase a new diagnosis",
+    "sourceCamera": "Camera capture",
+    "sourceUpload": "Upload",
+    "preview": "Preview",
+    "cannotLoad": "Unable to load video",
+    "search": "Search videos"
+  }
+}

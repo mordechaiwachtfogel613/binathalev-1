@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "title": "Discover Your Personality Through Your Face",
+    "desc": "Short  personality assessment using facial cues",
+    "cta": "Get Your Personality Report"
+  },
+  "stats": {
+    "microExpressions": "437",
+    "microExpressionsLabel": "Micro Expressions",
+    "pages": "80+",
+    "pagesLabel": "pages About Your Unique Personality",
+    "calculations": "10000+",
+    "calculationsLabel": "calculations Of the Algorithm"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step1Title": "Choose Assessment",
+    "step1Desc": "Choose from a list of tailored test for your needs",
+    "step2Title": "Record Short Video",
+    "step2Desc": "Record a 30 sec video with your phone or computer",
+    "step3Title": "Get Your Report",
+    "step3Desc": "Receive a detailed personality report and insights"
+  },
+  "popularPackages": {
+    "title": "Popular Packages",
+    "viewAll": "View all packages",
+    "start": "Start",
+    "trustBadge": "100% secure and private results in minutes"
+  },
+  "whatYouGet": {
+    "title": "What you will get?",
+    "item1Title": "Professional Presentation (PPTX)",
+    "item1Desc": "A well-structured, shareable personality report you can download and keep.",
+    "item2Title": "Online viewing on the website",
+    "item2Desc": "Securely access and review your results anytime from your dashboard.",
+    "item3Title": "Email delivery with link",
+    "item3Desc": "Receive a direct download link to your report straight in your inbox."
+  },
+  "testimonials": {
+    "title": "What people are saying",
+    "review": "The report was surprisingly detailed and well structured. It helped me understand my strengths and areas I need to work on.",
+    "person1": "Jordan Smith",
+    "person2": "Avery Park",
+    "person3": "Evelyn Rose"
+  },
+  "cta": {
+    "button": "Get Your Personality Report"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "NETWORK_ERROR": "Network error — please check your connection and try again.",
+  "INTERNAL_SERVER_ERROR": "An internal error occurred. Our team has been notified.",
+
+  "AUTH_INVALID_TOKEN": "Your credentials are invalid. Please log in again.",
+  "AUTH_TOKEN_EXPIRED": "Your session has expired. Please log in again.",
+  "AUTH_SESSION_EXPIRED": "Your session has expired. Please log in again.",
+  "AUTH_INSUFFICIENT_ROLE": "You do not have permission to perform this action.",
+  "AUTH_USER_NOT_FOUND": "User not found. Please contact support.",
+  "AUTH_COGNITO_UNAVAILABLE": "Authentication service is temporarily unavailable. Please try again in a few minutes.",
+
+  "NOT_FOUND_PRODUCT": "Product not found.",
+  "NOT_FOUND_ORDER": "Order not found.",
+  "NOT_FOUND_DIAGNOSIS": "Diagnosis not found.",
+  "NOT_FOUND_MEDIA": "File not found.",
+  "NOT_FOUND_GENERIC": "The requested item was not found.",
+
+  "VALIDATION_REQUEST_BODY": "The submitted data is invalid. Please review the form and try again.",
+  "VALIDATION_FILE_TYPE": "This file type is not supported.",
+  "VALIDATION_FILE_SIZE": "The file exceeds the maximum allowed size.",
+
+  "BUSINESS_COUPON_INVALID": "This coupon code is not valid.",
+  "BUSINESS_COUPON_ALREADY_USED": "This coupon code has already been used.",
+  "BUSINESS_ORDER_ALREADY_PAID": "This order has already been paid.",
+  "BUSINESS_DIAGNOSIS_IN_PROGRESS": "This diagnosis is already being processed.",
+  "BUSINESS_PRODUCT_INACTIVE": "This product is not currently available for purchase.",
+
+  "PAYMENT_DECLINED": "Payment was declined. Please check your card details and try again.",
+  "PAYMENT_WEBHOOK_INVALID_SIG": "A payment verification error occurred. Please contact support.",
+  "PAYMENT_PROVIDER_UNAVAILABLE": "Payment service is temporarily unavailable. Please try again in a few minutes.",
+  "PAYMENT_DUPLICATE_WEBHOOK": "This action has already been completed.",
+
+  "LLM_VALIDATION_FAILED": "Diagnosis processing failed repeatedly. Our team has been notified.",
+  "LLM_RATE_LIMITED": "The analysis service is currently busy. A retry will occur automatically.",
+  "LLM_PROVIDER_UNAVAILABLE": "The analysis service is temporarily unavailable. A retry will occur automatically.",
+  "LLM_PERMANENT_ERROR": "An error occurred during diagnosis processing. Please contact support.",
+
+  "INTEGRATION_BOOKPOD_ERROR": "The book generation service is temporarily unavailable. A retry will occur automatically.",
+  "INTEGRATION_S3_ERROR": "Storage service error. Please try again.",
+  "INTEGRATION_EMAIL_ERROR": "Email sending error. Please try again.",
+  "INTEGRATION_QUEUE_ERROR": "Processing queue error. Please contact support.",
+
+  "LANDING_PAGE_NOT_FOUND": "Landing page not found.",
+  "LANDING_PAGE_INACTIVE": "This landing page is currently inactive.",
+  "GUEST_TOKEN_INVALID": "Your access token is invalid. Please try purchasing again.",
+  "GUEST_TOKEN_EXPIRED": "Your access token has expired. Please try purchasing again.",
+  "GUEST_SCOPE_VIOLATION": "You are not authorised to perform this action.",
+  "CAPTCHA_REQUIRED": "CAPTCHA verification is required.",
+  "CAPTCHA_INVALID": "CAPTCHA verification failed. Please try again."
+}

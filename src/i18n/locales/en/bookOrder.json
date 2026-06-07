@@ -1,0 +1,59 @@
+{
+  "checkout": {
+    "title": "Book shipping details",
+    "subtitle": "Pick a title for the book and watch the cover preview update live. After submitting you will be taken to the order tracking page.",
+    "shippingHeader": "Shipping address",
+    "submit": "Confirm book order",
+    "submitting": "Submitting..."
+  },
+  "fields": {
+    "bookTitle": {
+      "label": "Book title (printed on the cover)",
+      "hint": "If left empty, the product title will be used. Up to 120 characters."
+    }
+  },
+  "preview": {
+    "label": "Cover preview",
+    "loading": "Loading preview...",
+    "error": "Failed to load the cover preview",
+    "iframeTitle": "Book cover preview",
+    "hint": "The preview updates as you type"
+  },
+  "validation": {
+    "bookTitleTooLong": "Book title is too long (max 120 characters)"
+  },
+  "errors": {
+    "missingDiagnosisId": "Missing diagnosis id",
+    "submitFailed": "Failed to save the order. Please try again."
+  },
+  "status": {
+    "title": "Book order tracking",
+    "subtitle": "Track the preparation, printing and shipping status of your book.",
+    "bookTitleLabel": "Book title",
+    "bookTitleFallback": "Personal book",
+    "trackingTitle": "Shipment tracking",
+    "trackingNumber": "Tracking number",
+    "trackingLink": "Open carrier tracking page",
+    "notReadyTitle": "Order not created yet",
+    "notReadyBody": "Complete your shipping details to confirm the order.",
+    "checkoutNeededTitle": "Complete shipping details",
+    "checkoutNeededBody": "To print and ship your book we need your shipping details.",
+    "completeCheckout": "Complete shipping details",
+    "stages": {
+      "creating": "In creation",
+      "pending": "Sent to print",
+      "printed": "Printed",
+      "shipped": "Shipping",
+      "delivered": "Received"
+    },
+    "values": {
+      "creating": "In creation",
+      "awaiting_approval": "In creation",
+      "pending": "Sent to print",
+      "printed": "Printed",
+      "shipped": "Shipping",
+      "delivered": "Received",
+      "failed": "Failed"
+    }
+  }
+}

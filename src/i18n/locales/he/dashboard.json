@@ -1,0 +1,42 @@
+{
+  "title": "דשבורד",
+  "tabs": {
+    "diagnoses": "אבחונים",
+    "videos": "סרטונים"
+  },
+  "mockMode": {
+    "title": "מצב בדיקות מהיר",
+    "desc": "עוקף את העלאת הוידאו - מיועד לפיתוח ובדיקות בלבד",
+    "createMock": "🚀 צור אבחון (mock)"
+  },
+  "search": "חפש אבחונים",
+  "noDiagnoses": "אין אבחונים עדיין",
+  "startFirst": "התחל את האבחון הראשון שלך",
+  "pendingReports": "דוחות ממתינים({{count}})",
+  "completedReports": "מוכן וסיום({{count}})",
+  "requestDate": "תאריך בקשה",
+  "startDiagnosis": "התחל אבחון",
+  "viewStatus": "צפה בסטטוס",
+  "viewReport": "צפה בדוח",
+  "share": "שתף",
+  "delete": "מחק",
+  "statusBadge": {
+    "failed": "נכשל",
+    "processing": "מעבד...",
+    "queued": "בתור...",
+    "created": "ממתין...",
+    "awaitingUpload": "ממתין...",
+    "completed": "הושלם"
+  },
+  "completedDate": "הושלם",
+  "videos": {
+    "noVideos": "אין סרטונים שמורים עדיין",
+    "noVideosDesc": "סרטונים נשמרים אוטומטית כחלק מתהליך האבחון",
+    "buyNew": "רכוש אבחון חדש",
+    "sourceCamera": "צילום מצלמה",
+    "sourceUpload": "העלאה",
+    "preview": "תצוגה מקדימה",
+    "cannotLoad": "לא ניתן לטעון את הסרטון",
+    "search": "חפש סרטונים"
+  }
+}

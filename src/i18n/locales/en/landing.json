@@ -1,0 +1,31 @@
+{
+  "defaultTitle": "Purchase",
+  "notFound": "Landing page not found.",
+
+  "form.fullName": "Full Name",
+  "form.email": "Email",
+  "form.couponOptional": "Coupon code (optional)",
+  "form.acceptTerms": "I agree to the",
+  "form.submit": "Continue to payment — {{price}}",
+  "form.secureNote": "Your payment is secure and encrypted",
+
+  "form.errors.nameTooShort": "Name must be at least 2 characters",
+  "form.errors.nameTooLong": "Name cannot exceed 120 characters",
+  "form.errors.emailInvalid": "Please enter a valid email address",
+  "form.errors.acceptTermsRequired": "You must accept the terms to continue",
+
+  "existingAccount.message": "This email is already registered. Please log in to continue with your purchase.",
+  "existingAccount.loginLink": "Log in to your account",
+
+  "paymentPage.title": "Complete Your Payment",
+  "paymentPage.iframeTitle": "Secure payment form",
+  "paymentPage.missingToken": "Access token is missing. Please return to the landing page and try again.",
+
+  "success.title": "Purchase Successful! 🎉",
+  "success.subtitle": "Thank you for your purchase.",
+  "success.emailNote": "Details have been sent to your email address.",
+  "success.registerNote": "Create an account to access your content at any time.",
+  "success.registerCta": "Create Account",
+  "success.existingAccountNote": "Log in to your account to access the content you purchased.",
+  "success.loginCta": "Log In"
+}

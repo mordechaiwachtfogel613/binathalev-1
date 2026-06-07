@@ -1,0 +1,20 @@
+{
+  "loading": "Just a moment...",
+  "title": "Just One More Step!",
+  "subtitle": "Before we begin, let's make sure you understand your rights 💜",
+  "termsOfService": "Terms of Service",
+  "termsReadTime": "Version {{version}} | 2-3 minute read",
+  "privacyPolicy": "Privacy Policy",
+  "privacyDesc": "Version {{version}} | How we protect you",
+  "consentForm": "Consent Form",
+  "consentDesc": "Version {{version}} | Your rights",
+  "agreementText": "I have read and agree to the documents listed above.",
+  "agreementBold": "I understand my rights",
+  "agreementSuffix": "and know that I can withdraw my consent at any time.",
+  "consentError": "Error saving consent. Please try again.",
+  "backToList": "← Back to list",
+  "versionInfo": "Version {{version}} | Updated: {{date}}",
+  "saving": "Saving...",
+  "confirmButton": "Confirm & Discover Your Insights!",
+  "securityNotice": "🔒 Your information is secure and private with us"
+}

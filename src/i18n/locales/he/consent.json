@@ -1,0 +1,20 @@
+{
+  "loading": "רק רגע...",
+  "title": "רק עוד צעד קטן!",
+  "subtitle": "לפני שנתחיל, בואו נוודא שאתה מבין את הזכויות שלך 💜",
+  "termsOfService": "תנאי השימוש",
+  "termsReadTime": "גרסה {{version}} | קריאה של 2-3 דקות",
+  "privacyPolicy": "מדיניות הפרטיות",
+  "privacyDesc": "גרסה {{version}} | איך אנו שומרים עליך",
+  "consentForm": "טופס הסכמה",
+  "consentDesc": "גרסה {{version}} | הזכויות שלך",
+  "agreementText": "קראתי ואני מסכים/ה למסמכים המפורטים מעלה.",
+  "agreementBold": "אני מבין/ה את הזכויות שלי",
+  "agreementSuffix": "ויודע/ת שאני יכול/ה לחזור בי בכל עת.",
+  "consentError": "שגיאה בשמירת ההסכמה. אנא נסה שוב.",
+  "backToList": "← חזרה לרשימה",
+  "versionInfo": "גרסה {{version}} | תאריך עדכון: {{date}}",
+  "saving": "שומר...",
+  "confirmButton": "אשר והמשך לגילוי התובנות!",
+  "securityNotice": "🔒 המידע שלך מאובטח ופרטי אצלנו"
+}

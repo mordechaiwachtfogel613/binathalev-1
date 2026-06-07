@@ -1,0 +1,31 @@
+{
+  "defaultTitle": "רכישה",
+  "notFound": "דף הנחיתה לא נמצא.",
+
+  "form.fullName": "שם מלא",
+  "form.email": "דוא\"ל",
+  "form.couponOptional": "קוד קופון (אופציונלי)",
+  "form.acceptTerms": "אני מסכים/ה ל",
+  "form.submit": "המשך לתשלום — {{price}}",
+  "form.secureNote": "התשלום מאובטח ומוצפן",
+
+  "form.errors.nameTooShort": "שם חייב להכיל לפחות 2 תווים",
+  "form.errors.nameTooLong": "שם לא יכול לעלות על 120 תווים",
+  "form.errors.emailInvalid": "כתובת דוא\"ל אינה תקינה",
+  "form.errors.acceptTermsRequired": "יש לאשר את תנאי השימוש להמשך",
+
+  "existingAccount.message": "כתובת הדוא\"ל כבר רשומה במערכת. התחבר לחשבונך כדי להמשיך לרכישה.",
+  "existingAccount.loginLink": "התחבר לחשבון",
+
+  "paymentPage.title": "השלמת התשלום",
+  "paymentPage.iframeTitle": "טופס תשלום מאובטח",
+  "paymentPage.missingToken": "אסימון גישה חסר. אנא חזור לדף הנחיתה ונסה שנית.",
+
+  "success.title": "הרכישה הצליחה! 🎉",
+  "success.subtitle": "תודה על רכישתך.",
+  "success.emailNote": "פרטים נשלחו לכתובת הדוא\"ל שלך.",
+  "success.registerNote": "צור חשבון כדי לגשת לתכנים שרכשת בכל עת.",
+  "success.registerCta": "צור חשבון",
+  "success.existingAccountNote": "התחבר לחשבונך כדי לגשת לתכנים שרכשת.",
+  "success.loginCta": "התחברות לחשבון"
+}

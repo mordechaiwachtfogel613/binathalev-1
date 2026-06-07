@@ -1,0 +1,59 @@
+{
+  "checkout": {
+    "title": "פרטי משלוח של הספר",
+    "subtitle": "בחרו שם לספר וצפו בתצוגה מקדימה של הכריכה בזמן אמת. לאחר השליחה תועברו לעמוד מעקב הזמנה.",
+    "shippingHeader": "כתובת למשלוח",
+    "submit": "אישור הזמנת הספר",
+    "submitting": "שולח..."
+  },
+  "fields": {
+    "bookTitle": {
+      "label": "שם הספר (יודפס על הכריכה)",
+      "hint": "אם תשאירו ריק, נשתמש בשם המוצר. עד 120 תווים."
+    }
+  },
+  "preview": {
+    "label": "תצוגה מקדימה של הכריכה",
+    "loading": "טוען תצוגה...",
+    "error": "לא הצלחנו לטעון את התצוגה המקדימה",
+    "iframeTitle": "תצוגת כריכת הספר",
+    "hint": "התצוגה מתעדכנת אוטומטית בעת הקלדה"
+  },
+  "validation": {
+    "bookTitleTooLong": "שם הספר ארוך מדי (עד 120 תווים)"
+  },
+  "errors": {
+    "missingDiagnosisId": "מזהה אבחון חסר",
+    "submitFailed": "שמירת ההזמנה נכשלה. נסו שוב."
+  },
+  "status": {
+    "title": "מעקב הזמנת ספר",
+    "subtitle": "כאן תוכלו לעקוב אחר סטטוס ההכנה, ההדפסה והמשלוח של הספר שלכם.",
+    "bookTitleLabel": "שם הספר",
+    "bookTitleFallback": "ספר אישי",
+    "trackingTitle": "מעקב משלוח",
+    "trackingNumber": "מספר מעקב",
+    "trackingLink": "לעמוד המעקב של חברת המשלוחים",
+    "notReadyTitle": "ההזמנה עדיין לא נוצרה",
+    "notReadyBody": "השלימו את פרטי המשלוח כדי לאשר את ההזמנה.",
+    "checkoutNeededTitle": "השלמת פרטי משלוח",
+    "checkoutNeededBody": "כדי שנוכל להדפיס ולשלוח לכם את הספר, השלימו את פרטי המשלוח.",
+    "completeCheckout": "להשלמת פרטי המשלוח",
+    "stages": {
+      "creating": "בתהליך יצירה",
+      "pending": "נשלח לדפוס",
+      "printed": "הודפס",
+      "shipped": "שולח",
+      "delivered": "התקבל"
+    },
+    "values": {
+      "creating": "בתהליך יצירה",
+      "awaiting_approval": "בתהליך יצירה",
+      "pending": "נשלח לדפוס",
+      "printed": "הודפס",
+      "shipped": "שולח",
+      "delivered": "התקבל",
+      "failed": "נכשל"
+    }
+  }
+}

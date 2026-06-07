@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WS Test</title>
+</head>
+<body>
+    <h2>WebSocket Test</h2>
+    <button onclick="connect()">Reconnect</button>
+    <div id="output"></div>
+    <script>
+        const output = document.getElementById('output');
+        // Use default port 8000 for server
+        const wsUrl = "ws://localhost:8000/ws/status/test-uuid-123";
+        
+        function log(msg) {
+            output.innerHTML += `<div>${new Date().toLocaleTimeString()} - ${msg}</div>`;
+            console.log(msg);
+        }
+
+        function connect() {
+            log("Connecting to " + wsUrl + " ...");
+            const ws = new WebSocket(wsUrl);
+
+            ws.onopen = () => {
+                log("✅ CONNECTED");
+            };
+
+            ws.onmessage = (evt) => {
+                log("📩 MESSAGE: " + evt.data);
+            };
+
+            ws.onclose = (evt) => {
+                log("❌ DISCONNECTED: Code " + evt.code + " Reason: " + evt.reason);
+            };
+
+            ws.onerror = (evt) => {
+                log("⚠️ ERROR. Check console.");
+            };
+        }
+        
+        connect();
+    </script>
+</body>
+</html>
